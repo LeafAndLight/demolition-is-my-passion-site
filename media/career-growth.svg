@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Clean Drop grows from one van to an empire</title>
+  <desc id="desc">A cartoon demolition van, a small fleet, and the company headquarters.</desc>
+  <defs>
+    <style>.panel{fill:#14181b;stroke:#ffc21a;stroke-width:8}.ink{stroke:#14181b;stroke-width:10;stroke-linejoin:round;stroke-linecap:round}.outline{fill:#fff0d2}.yellow{fill:#ffc21a}.orange{fill:#ff6a1f}.red{fill:#e5281e}.green{fill:#2fbf71}.gray{fill:#b9bdb8}.navy{fill:#344d5c}</style>
+  </defs>
+  <rect x="8" y="8" width="1184" height="344" rx="34" fill="#232b30"/>
+  <g transform="translate(22 32)"><rect class="panel" width="340" height="296" rx="28"/>
+    <g transform="translate(30 112)" class="ink"><path class="outline" d="M12 36h119l42 35h91q24 0 24 24v48H12z"/><path class="yellow" d="M131 38h62l39 34h-84z"/><path class="navy" d="M146 47h40l22 22h-62z"/><path class="orange" d="M15 111h262v32H15z"/><circle class="ink" fill="#14181b" cx="66" cy="146" r="25"/><circle fill="#fff1d3" cx="66" cy="146" r="9"/><circle class="ink" fill="#14181b" cx="230" cy="146" r="25"/><circle fill="#fff1d3" cx="230" cy="146" r="9"/><path class="red" d="M35 111h60v-26H63z"/></g>
+    <path d="M154 45v45" stroke="#ffc21a" stroke-width="8" stroke-linecap="round"/><circle cx="154" cy="38" r="10" fill="#ffc21a"/>
+  </g>
+  <path d="M380 180h45m-18-18 18 18-18 18" fill="none" stroke="#ffc21a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(430 32)"><rect class="panel" width="340" height="296" rx="28"/>
+    <g transform="translate(23 137) scale(.72)" class="ink"><path class="outline" d="M12 36h119l42 35h91q24 0 24 24v48H12z"/><path class="yellow" d="M131 38h62l39 34h-84z"/><path class="navy" d="M146 47h40l22 22h-62z"/><path class="orange" d="M15 111h262v32H15z"/><circle class="ink" fill="#14181b" cx="66" cy="146" r="25"/><circle fill="#fff1d3" cx="66" cy="146" r="9"/><circle class="ink" fill="#14181b" cx="230" cy="146" r="25"/><circle fill="#fff1d3" cx="230" cy="146" r="9"/></g>
+    <g transform="translate(146 137) scale(.72)" class="ink"><path class="outline" d="M12 36h119l42 35h91q24 0 24 24v48H12z"/><path class="yellow" d="M131 38h62l39 34h-84z"/><path class="navy" d="M146 47h40l22 22h-62z"/><path class="orange" d="M15 111h262v32H15z"/><circle class="ink" fill="#14181b" cx="66" cy="146" r="25"/><circle fill="#fff1d3" cx="66" cy="146" r="9"/><circle class="ink" fill="#14181b" cx="230" cy="146" r="25"/><circle fill="#fff1d3" cx="230" cy="146" r="9"/></g>
+    <g transform="translate(82 137) scale(.72)" class="ink"><path class="outline" d="M12 36h119l42 35h91q24 0 24 24v48H12z"/><path class="yellow" d="M131 38h62l39 34h-84z"/><path class="navy" d="M146 47h40l22 22h-62z"/><path class="orange" d="M15 111h262v32H15z"/><circle class="ink" fill="#14181b" cx="66" cy="146" r="25"/><circle fill="#fff1d3" cx="66" cy="146" r="9"/><circle class="ink" fill="#14181b" cx="230" cy="146" r="25"/><circle fill="#fff1d3" cx="230" cy="146" r="9"/></g>
+  </g>
+  <path d="M790 180h45m-18-18 18 18-18 18" fill="none" stroke="#ffc21a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(840 32)"><rect class="panel" width="340" height="296" rx="28"/>
+    <path class="outline ink" d="M78 78h184v176H78z"/><path class="yellow ink" d="m67 79 103-43 103 43"/><rect class="orange ink" x="138" y="164" width="65" height="90" rx="8"/>
+    <g fill="#8c979b" stroke="#14181b" stroke-width="8"><rect x="97" y="107" width="38" height="35" rx="6"/><rect x="153" y="107" width="38" height="35" rx="6"/><rect x="208" y="107" width="30" height="35" rx="6"/></g>
+    <path d="M171 35v-16" stroke="#14181b" stroke-width="8"/><path class="red ink" d="M150 17h42l-21 24z"/>
+  </g>
+</svg>
