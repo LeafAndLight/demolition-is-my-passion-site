@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" role="img" aria-labelledby="title desc">
+  <title id="title">Demolition Is My Passion</title><desc id="desc">Stacked chunky title with hazard bars and a violet outline.</desc>
+  <defs><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff" offset=".36"/><stop stop-color="#fff" offset=".38"/><stop stop-color="#ffc21a" offset="1"/></linearGradient><filter id="shadow" x="-15%" y="-15%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".65"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <g font-family="Impact, 'Arial Black', sans-serif" font-weight="1000" font-style="italic" text-anchor="middle" paint-order="stroke fill" filter="url(#shadow)">
+    <text x="550" y="133" font-size="124" letter-spacing="-5" fill="url(#gold)" stroke="#14181b" stroke-width="27" stroke-linejoin="round">DEMOLITION</text>
+    <text x="550" y="133" font-size="124" letter-spacing="-5" fill="url(#gold)" stroke="#5b43c4" stroke-width="17" stroke-linejoin="round">DEMOLITION</text>
+    <path d="m438 31 15 20-14 16 18 18-12 18" fill="none" stroke="#14181b" stroke-width="7" stroke-linecap="round"/>
+    <path d="m450 30 15 20-14 16 18 18-12 18" fill="none" stroke="#fff0d2" stroke-width="3" stroke-linecap="round"/>
+    <g transform="translate(180 0) skewX(-12)"><path fill="#14181b" d="M22 167h144v17H22zm0 27h144v17H22z"/><path fill="#ffc21a" d="M22 167h28v17H22zm56 0h28v17H78zm56 0h28v17h-28zM22 194h28v17H22zm56 0h28v17H78zm56 0h28v17h-28z"/></g>
+    <g transform="translate(790 0) skewX(-12)"><path fill="#14181b" d="M22 167h144v17H22zm0 27h144v17H22z"/><path fill="#ffc21a" d="M22 167h28v17H22zm56 0h28v17H78zm56 0h28v17h-28zM22 194h28v17H22zm56 0h28v17H78zm56 0h28v17h-28z"/></g>
+    <text x="550" y="221" font-size="54" letter-spacing="7" fill="#fff0d2" stroke="#14181b" stroke-width="18" stroke-linejoin="round">IS MY</text>
+    <text x="550" y="221" font-size="54" letter-spacing="7" fill="#fff0d2" stroke="#5b43c4" stroke-width="10" stroke-linejoin="round">IS MY</text>
+    <text x="550" y="337" font-size="128" letter-spacing="-3" fill="url(#gold)" stroke="#14181b" stroke-width="28" stroke-linejoin="round">PASSION</text>
+    <text x="550" y="337" font-size="128" letter-spacing="-3" fill="url(#gold)" stroke="#5b43c4" stroke-width="17" stroke-linejoin="round">PASSION</text>
+  </g>
+</svg>

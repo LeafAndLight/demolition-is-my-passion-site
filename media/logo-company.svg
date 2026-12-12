@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 184" role="img" aria-labelledby="title desc">
+  <title id="title">Clean Drop Demolition Co.</title><desc id="desc">A leaning building with an approving green check beside the Clean Drop wordmark.</desc>
+  <g transform="translate(8 10)"><rect x="3" y="3" width="164" height="160" rx="23" fill="#fff0d2" stroke="#14181b" stroke-width="8"/><g transform="rotate(5 78 84)" fill="#25323a"><path d="M44 42h76v94H44z"/><path fill="#fff0d2" d="M54 52h15v17H54zm35 0h18v17H89zm-35 34h15v17H54zm35 0h18v17H89z"/></g><path d="m28 118 34 25 66-66" fill="none" stroke="#2fbf71" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="190" y="91" fill="#fff0d2" font-family="Impact, 'Arial Black', sans-serif" font-size="76" letter-spacing="1">CLEAN DROP</text>
+  <path d="M192 108h550" stroke="#ffc21a" stroke-width="5"/>
+  <text x="194" y="151" fill="#ffc21a" font-family="Arial, sans-serif" font-size="29" font-weight="900" letter-spacing="7">DEMOLITION CO.</text>
+</svg>

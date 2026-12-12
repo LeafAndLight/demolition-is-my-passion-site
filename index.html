@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14181b">
+  <meta name="description" content="A mixed reality demolition game for Meta Quest. Plant the charges, press the button, and try to leave with your reputation." />
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Demolition Is My Passion">
+  <meta property="og:description" content="Bringing it down is easy. Walking away with your reputation is the hard part.">
+  <meta property="og:image" content="media/social-preview.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Demolition Is My Passion">
+  <meta name="twitter:description" content="A mixed reality demolition game for Meta Quest.">
+  <meta name="twitter:image" content="media/social-preview.webp">
+  <title>Demolition Is My Passion | Clean Drop Demolition Co.</title>
+  <link rel="icon" href="media/icon-game.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="media/keyart.webp" type="image/webp">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the site</a>
+  <canvas class="blast-canvas" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Clean Drop Demolition Co., home">
+      <img src="media/logo-company.svg" width="238" height="58" alt="Clean Drop Demolition Co.">
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#the-job">The job</a><a href="#crew">The crew</a><a href="#arsenal">The arsenal</a><a href="#report">Incident report</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <img class="hero-art parallax" src="media/keyart.webp" alt="Mack Tumble stands proudly beside the plunger as D-UM flies past a tipping building." width="1536" height="1024" fetchpriority="high">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">A mixed reality demolition game</p>
+        <h1 id="hero-title"><img src="media/logo-game.svg" alt="Demolition Is My Passion" width="900" height="300"></h1>
+        <p class="hero-line">Bringing it down is easy. Walking away with your reputation is the hard part.</p>
+        <div class="hero-actions">
+          <button class="button button-yellow" type="button" data-notice="The Meta Quest listing is in preparation.">Wishlist on Meta Quest</button>
+          <button class="button button-quiet" type="button" data-notice="The trailer is in production. We will post it when the build is ready.">Watch the trailer</button>
+        </div>
+        <p class="platforms">In development for Meta Quest 2, 3S and 3</p>
+      </div>
+      <p class="hero-stamp" aria-hidden="true">WITHIN<br>TOLERANCE</p>
+      <div class="hero-tape" aria-hidden="true"><span>CAUTION · DEMOLITION IN PROGRESS · DO NOT CROSS · </span><span>CAUTION · DEMOLITION IN PROGRESS · DO NOT CROSS · </span></div>
+    </section>
+
+    <div class="tape-crossing" aria-hidden="true"><div class="tape-row"><span>CAUTION · DEMOLITION IN PROGRESS · DO NOT CROSS · </span><span>CAUTION · DEMOLITION IN PROGRESS · DO NOT CROSS · </span></div><div class="tape-row tape-row-back"><span>KEEP OUT (PLEASE) · CLEAN DROP DEMOLITION CO. · </span><span>KEEP OUT (PLEASE) · CLEAN DROP DEMOLITION CO. · </span></div></div>
+
+    <section class="job section-wrap" id="the-job" aria-labelledby="job-title">
+      <div class="section-heading"><p class="eyebrow">A shift at Clean Drop</p><h2 id="job-title">The building falls.<br><span>The bill stays.</span></h2><p class="lead">A toy building rises on your living room floor. The client expects the site to stay on the floor, too.</p></div>
+      <div class="job-scene" aria-label="A toy building assembles as you plan the job">
+        <div class="blueprint-grid" aria-hidden="true"></div>
+        <div class="toy-building" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="lot-tape" aria-hidden="true"></div><span class="job-tag tag-one">SITE 04-B</span><span class="job-tag tag-two">CLIENT WAITING</span><span class="job-tag tag-three">BUDGET: TIGHT</span>
+      </div>
+      <ol class="steps">
+        <li><span class="step-mark">01</span><h3>Choose the contract.</h3><p>Pick a building and a client with opinions. Mark the lot on your own floor.</p></li>
+        <li><span class="step-mark">02</span><h3>Do the work.</h3><p>Scan the structure, shop from the van, plant the charges and wire the sequence. Mind the budget.</p></li>
+        <li><span class="step-mark">03</span><h3>Press the button.</h3><p>Watch it fall. Collect the payment. Find out what happened to your good name.</p></li>
+      </ol>
+    </section>
+
+    <section class="crew section-wrap" id="crew" aria-labelledby="crew-title">
+      <div class="section-heading"><p class="eyebrow">Personnel file · current status: employed</p><h2 id="crew-title">Meet the professionals.</h2></div>
+      <div class="crew-grid">
+        <article class="crew-card mack-card">
+          <div class="portrait portrait-mack" role="img" aria-label="Mack Tumble, licensed demolitionist, from the approved key art"></div>
+          <div class="crew-copy"><p class="crew-role">Licensed demolitionist · 20 years on the job</p><h3>Mack Tumble</h3><blockquote>“Demolition is my passion. Paperwork is my hobby.”</blockquote><p>He admires every collapse with his eyes closed. This has not affected his confidence.</p></div>
+          <span class="file-stamp">LICENCE<br>ON FILE*</span>
+        </article>
+        <article class="crew-card dum-card">
+          <div class="portrait portrait-dum" role="img" aria-label="D-UM, field assistant and involuntary airborne camera operator, from the approved key art"></div>
+          <div class="crew-copy"><p class="crew-role">Field assistant · camera operator · airborne</p><h3>D-UM</h3><blockquote>“Camera intact. Your reputation is still being evaluated.”</blockquote><p>He records your version of events. Sometimes from the air.</p></div>
+          <span class="rec-light" aria-label="Recording"></span>
+        </article>
+      </div>
+      <p class="fine-print">*Licence location currently under review.</p>
+      <div class="flying-dum" aria-hidden="true"><img src="media/d-um.svg" width="120" height="110" alt=""></div>
+    </section>
+
+    <section class="arsenal section-wrap" id="arsenal" aria-labelledby="arsenal-title">
+      <div class="section-heading"><p class="eyebrow">Van inventory · count may be approximate</p><h2 id="arsenal-title">Serious tools.<br><span>And the duck.</span></h2><p class="lead">Pick a tool, stay inside the budget, and keep the rubber duck away from the paperwork.</p></div>
+      <div class="sticker-grid" aria-label="Tools from the Clean Drop van. Stickers can be dragged around.">
+        <button class="sticker sticker-cone" type="button" aria-label="Orange traffic cone sticker" draggable="false"><span class="sticker-icon" aria-hidden="true">▲</span><span>Perimeter cone</span></button>
+        <button class="sticker sticker-charge" type="button" aria-label="Cartoon charge bundle sticker" draggable="false"><span class="sticker-icon" aria-hidden="true">▮▮▮</span><span>Three-stage charge</span></button>
+        <button class="sticker sticker-duck" type="button" aria-label="Rubber duck with a tiny hazard label sticker" draggable="false"><span class="sticker-icon" aria-hidden="true">🦆</span><span>Duck · approved*</span></button>
+        <button class="sticker sticker-tool" type="button" aria-label="Open red plunger detonator sticker" draggable="false"><span class="sticker-icon" aria-hidden="true">●</span><span>The button</span></button>
+        <button class="sticker sticker-clipboard" type="button" aria-label="Incident report clipboard sticker" draggable="false"><span class="sticker-icon" aria-hidden="true">☑</span><span>Incident report</span></button>
+      </div>
+      <p class="sticker-hint" aria-live="polite">Try moving a sticker. It will return to its assigned position.</p>
+    </section>
+
+    <section class="incident section-wrap" id="report" aria-labelledby="report-title">
+      <div class="section-heading"><p class="eyebrow">Form CD-04 · completed by D-UM</p><h2 id="report-title">So, boss.<br><span>Did we make money?</span></h2></div>
+      <div class="report-card">
+        <div class="report-tabs" role="group" aria-label="Choose the demolition result">
+          <button type="button" data-report="clean" aria-pressed="true">Clean drop</button><button type="button" data-report="standing" aria-pressed="false">Still standing</button><button type="button" data-report="street" aria-pressed="false">On the street</button>
+        </div>
+        <div class="report-body" aria-live="polite"><span class="report-label">OFFICIAL RESULT</span><p class="report-line" id="report-line">The building is down. The company, for now, is not.</p><dl><div><dt>Payment</dt><dd id="report-pay">Contract + clean-drop bonus</dd></div><div><dt>Reputation</dt><dd id="report-rep">Temporarily intact</dd></div></dl></div>
+        <span class="report-stamp" id="report-stamp" aria-hidden="true">WITHIN<br>TOLERANCE</span>
+      </div>
+    </section>
+
+    <section class="gallery section-wrap" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading"><p class="eyebrow">From the approved concept file</p><h2 id="gallery-title">A site under observation.</h2><p class="lead">This is key art, not a gameplay screenshot. Real captures will arrive when the build is ready.</p></div>
+      <button class="gallery-image" type="button" aria-label="View the approved key art larger" data-lightbox="media/keyart.webp"><img src="media/keyart.webp" alt="Approved concept art: Mack Tumble, D-UM, the company van and a fictional building coming down." width="1536" height="1024" loading="lazy"><span>Approved key art · concept render</span></button>
+      <p class="planned-shots">Planned field notes: mark the lot · scan the structure · cover open · clean drop · incident in progress.</p>
+    </section>
+
+    <section class="big-button-section" id="the-button" aria-labelledby="button-title">
+      <div class="button-copy"><p class="eyebrow">Final instruction from the office</p><h2 id="button-title">Do not press.</h2><p>(You are going to press it.)</p><button class="big-red-button" type="button" aria-label="Press the big red button"><span class="button-cover" aria-hidden="true"></span><span class="button-dome" aria-hidden="true"></span><span class="button-label">PRESS<br>BUTTON</span></button><p class="button-status" aria-live="polite">The button is covered. Your call.</p></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-tape" aria-hidden="true">DANGER · KEEP OUT · CLEAN DROP DEMOLITION CO. · </div>
+    <div class="footer-main"><a class="brand" href="#top"><img src="media/logo-company.svg" width="238" height="58" alt="Clean Drop Demolition Co."></a><p>“We bring it down. Mostly on purpose.”<br>Clean Drop Demolition Co. is a fictional company. No real buildings were harmed.</p><div class="footer-links"><span>Leaf &amp; Light Studio · Brazil</span><a href="privacy/">Privacy policy</a><a href="mailto:leafandlightcontac@gmail.com">Contact</a></div></div>
+  </footer>
+  <dialog class="lightbox" aria-label="Key art viewer"><button class="lightbox-close" type="button" aria-label="Close image">Close</button><img src="media/keyart.webp" alt=""></dialog>
+  <div class="notice" role="status" aria-live="polite"></div>
+  <div class="final-dum" aria-hidden="true"><img src="media/d-um.svg" width="120" height="110" alt=""></div>
+</body>
+</html>

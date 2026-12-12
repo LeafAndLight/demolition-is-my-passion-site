@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Demolition Is My Passion game icon concept</title>
+  <defs><linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#5b43c4"/><stop offset="1" stop-color="#ff6a1f"/></linearGradient><radialGradient id="dome" cx=".34" cy=".2"><stop stop-color="#ffaaa0"/><stop offset=".3" stop-color="#ff594e"/><stop offset="1" stop-color="#aa1915"/></radialGradient></defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <path d="M82 111 132 71h248l50 40v281l-50 48H132l-50-48z" fill="#14181b" stroke="#ffc21a" stroke-width="22"/>
+  <path d="m99 151 45-31h224l45 31v208l-45 35H144l-45-35z" fill="#ffc21a" stroke="#14181b" stroke-width="16"/>
+  <path d="M115 156h281v39H115zm0 78h281v39H115zm0 78h281v39H115z" fill="#14181b"/>
+  <path d="M115 156h48v39h-48zm96 0h48v39h-48zm96 0h48v39h-48zM163 234h48v39h-48zm96 0h48v39h-48zm96 0h48v39h-48zM115 312h48v39h-48zm96 0h48v39h-48zm96 0h48v39h-48z" fill="#ffc21a"/>
+  <ellipse cx="259" cy="264" rx="112" ry="96" fill="#14181b" stroke="#fff0d2" stroke-width="12"/>
+  <ellipse cx="259" cy="244" rx="87" ry="76" fill="url(#dome)"/>
+  <ellipse cx="231" cy="215" rx="30" ry="14" transform="rotate(-25 231 215)" fill="#fff0d2" opacity=".8"/>
+  <path d="M248 179V91h23v88M207 97h106l-21 30h-64z" fill="#14181b" stroke="#ffc21a" stroke-width="10" stroke-linejoin="round"/>
+  <path d="m410 92 18 34 37-8-18 34 27 27-39 2-12 38-18-34-37 8 18-34-27-27 39-2z" fill="#fff3b0" stroke="#ff6a1f" stroke-width="9" stroke-linejoin="round"/>
+</svg>
