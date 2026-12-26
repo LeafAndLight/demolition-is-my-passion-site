@@ -185,10 +185,10 @@
 
   const lightbox = document.querySelector(".lightbox");
   const lightboxImage = lightbox.querySelector("img");
-  document.querySelector("[data-lightbox]").addEventListener("click", (event) => {
+  document.querySelectorAll("[data-lightbox]").forEach((shot) => shot.addEventListener("click", (event) => {
     lightboxImage.src = event.currentTarget.dataset.lightbox;
     if (lightbox.showModal) lightbox.showModal();
-  });
+  }));
   lightbox.querySelector(".lightbox-close").addEventListener("click", () => lightbox.close());
 
   const animatedSections = document.querySelectorAll(".tape-crossing,.job-scene,.crew,.arsenal,.report-card,.flying-dum");
